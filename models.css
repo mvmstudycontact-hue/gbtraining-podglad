@@ -1,0 +1,30 @@
+.model-stage { position:relative; isolation:isolate; overflow:hidden; min-width:0; border-radius:22px; background:#141615; color:#f8faf2; }
+.drill-stage { align-self:center; width:100%; }
+.model-frame { position:relative; }
+.model-stage img { display:block; width:100%; height:auto; }
+.drill-path { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; }
+.drill-path path { fill:none; stroke:#d4fc73; stroke-width:2; stroke-dasharray:3 5; vector-effect:non-scaling-stroke; filter:drop-shadow(0 1px 2px #141810); }
+.drill-path circle { fill:white; stroke:#668520; stroke-width:.5; }
+.city-pin { font-family:inherit; cursor:pointer; }
+.model-caption { margin:0; position:absolute; bottom:0; width:100%; padding:28px 16px 10px; background:linear-gradient(transparent,#071007ce); color:white!important; font-size:.8rem!important; font-weight:600; pointer-events:none; }
+.region-model { align-self:center; }
+.region-model .model-frame { overflow:hidden; }
+
+/* Mapa: tylko dwie nazwy miast, napisane jak etykiety na mapie, i dokładne obrysy granic. */
+.region-map { background:#1b2433; }
+.city-shapes { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.city-shapes path { fill:#c8f250; fill-opacity:.05; stroke:#fff; stroke-width:1.6; stroke-linejoin:round; vector-effect:non-scaling-stroke; transition:fill-opacity .3s, stroke .3s; }
+.city-shapes path.is-on { fill-opacity:.16; stroke:#c8f250; stroke-width:2.2; }
+.city-pin { position:absolute; transform:translate(-50%,-50%); border:0; border-radius:6px; background:none; color:#fff; min-height:40px; padding:6px 10px; font-size:clamp(.82rem,1.6vw,1.25rem); line-height:1; font-weight:700; text-shadow:0 1px 3px #0b111c, 0 0 14px #0b111ccc; }
+.region-note { padding:14px 18px; background:#191c19; font-size:.85rem!important; color:#fff!important; margin:0; }
+.model-stage :focus-visible { outline:2px solid white; outline-offset:-4px; }
+
+
+.drill-stage .model-frame { overflow:hidden; }
+.drill-camera { position:relative; }
+
+.city-pin { text-transform:none; letter-spacing:0; }
+.city-pin[aria-pressed=true] { color:#c8f250; }
+.map-credit { position:absolute; bottom:4px; right:6px; padding:2px 6px; border-radius:3px; background:#101820dc; color:white; font:11px/1.35 system-ui,sans-serif; }
+.ring-seg:focus-visible { outline:none; }
+.ring-seg:focus-visible path { stroke:var(--ink); stroke-width:2; }

@@ -1,0 +1,226 @@
+/* Wspólne zmienne oraz dwie sceny ze zdjęciem: hero (góra) i kontakt (dół). */
+* { box-sizing: border-box; }
+:root {
+  color-scheme: dark;
+  --white: #f4f4eb;
+  --accent: #c8f250;
+  --pad: clamp(18px, 3.5vw, 72px);   /* margines boczny treści */
+  --f: clamp(9px, 1.75vw, 36px);     /* odsunięcie cienkich linii ramki od krawędzi */
+  --thin: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='discrete' tableValues='0 1'/%3E%3CfeFuncG type='discrete' tableValues='0 1'/%3E%3CfeFuncB type='discrete' tableValues='0 1'/%3E%3CfeFuncA type='table' tableValues='1 0 1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font-family: "Montserrat", system-ui, sans-serif;
+  background: #10130f;
+  color: var(--white);
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+body, h1, h2, h3, p { margin: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+
+/* ---------- Scena ze zdjęciem ---------- */
+.hero-scene, .outro-scene {
+  position: relative;
+  isolation: isolate;
+}
+.photo-track {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+.hero-photo {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  background: linear-gradient(180deg, #090d0b32, transparent 47%, #080b0912 70%, #0609077a),
+              #121511 url("assets/boisko.webp") center center / cover no-repeat;
+}
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/winieta.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+/* Ziarno leży nad całą sceną, także nad szkłem i tekstem, jak na odbitce. */
+.hero-scene::after, .outro-scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: var(--grain);
+  opacity: .3;
+}
+/* Cienkie linie ramki: przecinają się w rogach i biegną do krawędzi ekranu. */
+.hero::before, .outro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  --l: linear-gradient(#ffffff6b, #ffffff6b);
+  background:
+    var(--l) left var(--f) top / 1px 100% no-repeat,
+    var(--l) right var(--f) top / 1px 100% no-repeat,
+    var(--l) left top var(--f) / 100% 1px no-repeat,
+    var(--l) left bottom var(--f) / 100% 1px no-repeat;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4vh, 60px);
+  padding: clamp(40px, 8svh, 96px) var(--pad) calc(var(--f) + clamp(12px, 2vh, 26px));
+}
+.intro { text-align: center; position: relative; z-index: 1; }
+.brand-mark {
+  display: block;
+  width: auto;
+  height: clamp(104px, 17svh, 190px);
+  margin: 0 auto clamp(14px, 2.2svh, 28px);
+}
+/* Brandbook: nadtytuł = Montserrat SemiBold, wersaliki, tracking 250 */
+.eyebrow {
+  font-size: clamp(.62rem, .8vw, .82rem);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .25em;
+  color: #e9ebe2;
+  margin-bottom: clamp(12px, 2svh, 22px);
+}
+.eyebrow .sep { opacity: .5; margin: 0 .6em; }
+/* Gdy napis łamie się na dwie linie, kreska rozdzielająca znika. */
+@media (max-width: 760px) {
+  .eyebrow .sep { display: none; }
+  .eyebrow .part { display: block; }
+}
+/* Nagłówek łączy cienki krój z grubym krojem z brandbooka (ExtraBold Italic). */
+h1 {
+  font-size: clamp(34px, min(5.4vw, 8.5svh), 100px);
+  line-height: 1.04;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  font-weight: 800;
+  font-style: italic;
+}
+h1 .thin {
+  font-family: var(--thin);
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: -.045em;
+}
+h1 em { font-style: italic; color: var(--accent); }
+.hero-lead {
+  max-width: 62ch;
+  margin: clamp(14px, 2.2svh, 26px) auto 0;
+  font-family: var(--thin);
+  font-weight: 300;
+  font-size: clamp(.95rem, 1.25vw, 1.2rem);
+  line-height: 1.4;
+  letter-spacing: -.005em;
+  color: #f1f2ea;
+  text-wrap: balance;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 28px;
+  margin-top: clamp(16px, 2.8svh, 32px);
+}
+.jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4em;
+  padding: 8px 0 5px;
+  color: var(--white);
+  border-bottom: 1px solid currentColor;
+  text-decoration: none;
+  font-size: .79rem;
+  font-weight: 600;
+}
+/* Większe pole dotyku (min. 44 px) bez zmiany wyglądu podkreślenia. */
+.jump { position: relative; }
+.jump::after { content: ""; position: absolute; inset: -6px -4px; }
+.jump span { font-size: 1.35em; }
+.jump:hover { color: var(--accent); }
+
+.training { width: 100%; max-width: 1800px; position: relative; }
+.section-title { display: flex; align-items: center; gap: 18px; padding: 0 2px 12px; }
+.section-title h2 {
+  font-size: clamp(.7rem, .85vw, .9rem); font-weight: 600;
+  text-transform: uppercase; letter-spacing: .25em;
+}
+.section-title i { height: 1px; flex: 1; background: #ffffff55; }
+
+/* ---------- Karty Clear (liquid glass) ---------- */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+.card {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(106px, 15vh, 166px);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  padding: clamp(14px, 1.55vw, 27px);
+  border: 1px solid transparent;
+  border-radius: 22px;
+  background: transparent;
+  color: var(--white);
+  text-decoration: none;
+  box-shadow: inset 0 1px 3px #ffffff18, 0 2px 6px #0003;
+  text-shadow: 0 1px 4px #000c;
+}
+.glass-lens {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  opacity: .94;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: linear-gradient(145deg, #fffB, #fffc 3%, #fff2 24%, #0005 49%, #fff2 68%, #fff9 92%, #fff3);
+  -webkit-backdrop-filter: contrast(1.3) saturate(1.25);
+  backdrop-filter: contrast(1.3) saturate(1.25);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+/* Brandbook: podtytuł = SemiBold, tekst = Regular z interlinią 150% */
+.card h3 { font-size: clamp(22px, 2.1vw, 38px); font-weight: 600; letter-spacing: 0; line-height: 1.1; }
+.card p { max-width: 36ch; font-size: clamp(.8rem, .95vw, 1rem); font-weight: 400; line-height: 1.5; color: #eceee5; }
+
+@media (max-width: 650px) {
+  .hero-photo { background-position: 55% center; }
+  .hero { padding: clamp(40px, 8svh, 80px) 18px calc(var(--f) + 10px); gap: 28px; }
+  h1 { font-size: clamp(19px, 5.9vw, 46px); }
+  h1 .thin { font-size: 1.07em; }
+  .hero-lead .more { display: none; }
+  .cards { grid-template-columns: 1fr; gap: 5px; }
+  .card { min-height: 0; display: grid; grid-template-columns: minmax(max-content, 36%) 1fr; align-items: center; padding: 12px 20px 12px 14px; gap: 10px; border-radius: 15px; }
+  .card h3 { font-size: clamp(17px, 4.4vw, 24px); }
+  .card p { font-size: .78rem; }
+  .section-title { padding-bottom: 8px; }
+}
+@media (max-height: 590px) and (min-width: 651px) {
+  .hero { padding-block: clamp(19px, 5svh, 30px) calc(var(--f) + 8px); gap: 18px; }
+  .brand-mark { height: clamp(84px, 18svh, 110px); margin-bottom: 12px; }
+  h1 { font-size: clamp(30px, 7svh, 42px); }
+  .hero-lead { display: none; }
+  .card { min-height: 78px; padding: 10px 14px; gap: 4px; }
+}
