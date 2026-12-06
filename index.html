@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow"><!-- tylko wersja robocza: usunąć po podpięciu domeny -->
+  <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#10130f">
   <title>GBTraining | Indywidualne treningi piłki nożnej Jaworzno</title>
   <meta name="description" content="Indywidualne treningi piłki nożnej z Mateuszem Gubałą. Treningi 1 na 1 oraz w małych grupach dla dzieci i młodzieży. Jaworzno, Sosnowiec i okolice.">
@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,800&display=swap">
-  <link rel="stylesheet" href="hero.css?v=20261206">
-  <link rel="stylesheet" href="strona.css?v=20261206">
-  <link rel="stylesheet" href="models.css?v=20261206">
+  <link rel="stylesheet" href="hero.css?v=20261206b">
+  <link rel="stylesheet" href="strona.css?v=20261206b">
+  <link rel="stylesheet" href="models.css?v=20261206b">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,9 +83,10 @@
       <nav id="menu" aria-label="Główna">
         <a href="#top">Strona główna</a>
         <a href="#treningi">Treningi</a>
+        <a href="#o-mnie">O mnie</a>
         <a href="#cennik">Cennik</a>
         <a href="#galeria">Galeria</a>
-        <a href="#o-mnie">O mnie</a>
+        <a href="#faq">FAQ</a>
         <a href="#kontakt">Kontakt</a>
         <a class="btn btn--dark nav-cta" href="#kontakt">Umów trening</a>
       </nav>
@@ -298,134 +299,6 @@
         </div>
       </section>
 
-      <!-- ============ CENNIK ============ -->
-      <section class="sec dark pricing" id="cennik" aria-labelledby="cennik-h">
-        <p class="ghost" aria-hidden="true">Cennik</p>
-        <div class="split-head" data-reveal>
-          <div>
-            <p class="label"><i></i>Cennik treningów</p>
-            <h2 class="display" id="cennik-h"><b>Zainwestuj</b> <span>w swój piłkarski rozwój.</span></h2>
-          </div>
-          <p class="lead">Wybierz formę treningu dopasowaną do swoich potrzeb. Niezależnie od liczby uczestników stawiam na indywidualne podejście, jakość ćwiczeń i świadomy rozwój zawodnika.</p>
-        </div>
-        <div class="prices" data-reveal>
-          <article class="price-card price-card--accent">
-            <p class="dots" aria-hidden="true"><i></i></p>
-            <p class="amount"><span class="num">130</span><span class="cur">zł</span></p>
-            <h3>Trening indywidualny 1 na 1</h3>
-            <p class="per">za trening</p>
-          </article>
-          <article class="price-card">
-            <p class="dots" aria-hidden="true"><i></i><i></i></p>
-            <p class="amount"><span class="num">100</span><span class="cur">zł</span></p>
-            <h3>Trening dwuosobowy</h3>
-            <p class="per">za osobę</p>
-          </article>
-          <article class="price-card">
-            <p class="dots" aria-hidden="true"><i></i><i></i><i></i></p>
-            <p class="amount"><span class="num">100</span><span class="cur">zł</span></p>
-            <h3>Trening trzyosobowy</h3>
-            <p class="per">za osobę</p>
-          </article>
-          <div class="price-card price-card--list">
-            <h3>Każdy trening obejmuje</h3>
-            <ul class="ticks">
-              <li>Dobór ćwiczeń do poziomu zawodnika.</li>
-              <li>Pracę nad wybranymi elementami gry.</li>
-              <li>Wskazówki trenerskie.</li>
-              <li>Bieżącą analizę i korektę.</li>
-            </ul>
-            <p class="small">Termin oraz miejsce treningu ustalane są indywidualnie.</p>
-            <a class="btn btn--accent" href="#kontakt">Zarezerwuj termin treningu <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ GDZIE TRENUJEMY + CAMPY ============ -->
-      <section class="sec where" id="obszar" aria-labelledby="obszar-h">
-        <div class="where-text" data-reveal>
-          <p class="label"><i></i>Gdzie trenujemy?</p>
-          <h2 class="display" id="obszar-h"><b>Twój rozwój.</b> <span>Bliżej Ciebie.</span></h2>
-          <p class="lead">Prowadzę indywidualne treningi piłkarskie na terenie Jaworzna, Sosnowca i okolicznych miejscowości.</p>
-          <p>Wszystkie treningi odbywają się na wynajętych boiskach, a miejsce i termin ustalamy indywidualnie, w zależności od dostępności obiektów oraz potrzeb zawodnika.</p>
-          <p>Nie wiesz, czy możemy zorganizować trening w Twojej lokalizacji? Skontaktuj się ze mną i ustalimy szczegóły.</p>
-          <a class="btn btn--dark" href="#kontakt">Zapytaj o trening w swojej okolicy <span aria-hidden="true">→</span></a>
-        </div>
-
-        <div class="model-stage region-model" data-reveal>
-          <!-- Mapa z danych OpenStreetMap: tło (drogi, lasy, woda) jest przyciemnione poza granicami miast.
-               Granice Jaworzna i Sosnowca to dokładne obrysy relacji OSM 2003804 i 2003806, rzut Web Mercator, ten sam kadr co tło. -->
-          <div class="model-frame region-map">
-            <img src="assets/makiety/mapa-jaworzno-sosnowiec.webp" alt="Mapa obszaru treningów z zaznaczonymi granicami Jaworzna i Sosnowca. Sosnowiec leży na północny zachód od Jaworzna." width="1600" height="1307" loading="lazy">
-            <svg class="city-shapes" viewBox="0 0 2400 1960" preserveAspectRatio="none" aria-hidden="true">
-              <path data-city="Sosnowiec" d="M738 902l-1 1l-3 -8l-10 -14l-29 -26l-13 -13l-4 -6l-4 -6l-37 -98l-2 -8l-2 -22l-11 -48l-2 -3l-13 -20l-5 -5l-86 -57l-4 -5l-4 -6l-2 5l-1 -1l0 1l-3 -2l2 -3l-2 -1l-1 3l-14 -9l-5 -5l-48 -44l-2 -3l-2 -6l-4 -20l-5 0l-8 3l-23 2l-6 2l-10 6l-4 2l-54 -1l-3 -2l-4 -6l1 -6l4 -7l1 -5l-10 -31l-5 -49l4 0l1 -7l2 -1l0 -2l9 -2l16 -5l19 -3l37 -1l0 -4l18 -8l35 -8l2 4l2 -1l2 4l1 20l6 1l3 -2l6 -7l8 -3l17 -10l8 2l-1 -24l51 -5l-1 -6l-3 1l-1 -14l1 0l2 -2l21 -2l1 23l13 -2l32 -7l11 -1l-6 13l10 4l8 0l-1 -4l3 -2l1 -4l3 0l-1 12l11 0l9 -1l0 -11l-1 -7l-2 -9l-3 -5l1 0l1 1l4 -2l-1 -3l20 -12l-5 -10l20 -7l-7 -3l27 -5l16 -4l29 -13l14 -5l49 -5l7 0l4 -2l5 7l1 1l13 -1l10 1l8 0l8 -4l15 -11l15 -6l-1 -1l4 -3l2 0l11 0l18 9l0 1l3 1l15 6l16 3l14 2l-1 2l28 10l1 -2l43 15l13 2l-4 11l-6 8l14 8l-2 19l3 10l0 11l19 13l9 -12l2 2l1 -5l9 -1l11 1l3 -9l9 0l12 3l1 -7l9 -2l25 -1l3 1l4 6l2 64l-3 -1l-7 25l2 1l10 -8l1 1l2 0l-1 -2l6 -4l3 -1l0 -1l18 -24l19 -4l14 2l18 0l6 1l16 5l8 3l10 10l3 6l5 3l6 0l2 1l11 0l2 6l0 5l-3 23l2 1l-2 9l-4 -1l-2 6l2 9l-9 26l-5 8l-1 5l28 0l0 3l83 -9l14 3l-7 10l0 4l-3 10l8 -1l15 1l14 0l0 2l13 1l0 2l5 6l0 3l1 0l0 5l-7 0l-4 2l-8 0l-1 0l-1 0l1 22l6 -1l6 2l8 0l4 -3l3 -1l4 2l0 1l0 3l-3 4l-4 4l-13 4l-11 2l2 89l-1 0l-5 3l-1 2l1 2l5 4l4 2l1 3l-1 1l-6 1l-4 -1l-1 -4l-1 -2l-2 -2l-3 -1l-5 1l-2 2l-1 4l-1 5l-4 2l-12 -11l-3 -4l-5 -3l-7 6l-2 1l-4 -1l-5 -4l-4 0l-3 2l-4 4l-4 2l-1 -1l-3 -6l-5 -4l-5 2l-2 3l-1 3l-3 2l-14 2l0 3l-9 0l-3 3l-4 0l-6 3l-11 -11l3 -2l0 -1l-7 -2l-9 -9l-4 -2l-17 -5l-5 3l-2 3l0 4l-1 0l-13 4l-2 -1l-2 2l-2 3l0 4l-1 3l-4 4l-3 0l-14 -5l-5 -3l-4 1l-11 1l-8 3l-3 6l-2 -1l-4 -6l-13 0l-9 -6l-17 -3l-2 -1l-4 11l-3 2l-2 -4l0 -4l-2 -2l0 -4l-12 1l1 1l0 1l-4 4l-4 -2l0 -1l-2 0l-10 -3l-1 5l2 1l-1 2l-2 0l-1 0l-3 -1l2 -3l1 -1l1 -3l-2 -1l-4 -8l-6 -2l-2 1l-2 7l-14 -1l-4 -4l-1 -2l3 -10l-3 -7l-3 -1l-4 2l-2 2l-4 0l-4 -10l-3 0l-3 0l-1 0l-7 7l-2 1l0 2l-1 0l-2 -1l0 2l-3 3l3 6l-11 9l-12 1l-7 9l-2 -1l-2 1l-4 3l-2 0l-4 3l-1 1l-2 1l0 2l8 3l4 0l-6 2l-7 4l-2 5l-6 6l-4 3l-6 -10l-15 7l-6 2l-3 3l-6 3l-11 15l-3 3l-5 5l1 4l1 -2l1 0l4 2l2 -1l4 -2l5 12l16 29l23 13l7 14l-35 15l-23 36l-7 12l1 0l-5 6l-23 20l-142 4l0 3l-4 -3l-4 -2l-1 1l5 2l-1 2l-4 -1l-1 9l-2 5l-4 -3l-1 -6l-4 0l-1 -1l-1 1l-2 -2l-3 1l0 1l-4 2l-1 1z"/>
-              <path data-city="Jaworzno" d="M814 1055l-13 -36l-3 -6l-3 -5l-5 -5l-9 -5l-7 -2l-10 -2l-5 -2l-5 -4l-3 -5l-2 -7l-3 -44l-4 -19l-4 -11l1 -1l4 -2l0 -1l3 -1l2 2l1 -1l1 1l4 0l1 6l4 3l2 -5l1 -9l4 1l1 -2l-5 -2l1 -1l4 2l4 3l0 -3l142 -4l23 -20l5 -6l-1 0l7 -12l23 -36l35 -15l-7 -14l-23 -13l-16 -29l-5 -12l-4 2l-2 1l-4 -2l-1 0l-1 2l-1 -4l5 -5l3 -3l11 -15l6 -3l3 -3l6 -2l15 -7l6 10l4 -3l6 -6l2 -5l7 -4l6 -2l-4 0l-8 -3l0 -2l2 -1l1 -1l4 -3l2 0l4 -3l2 -1l2 1l7 -9l12 -1l11 -9l-3 -6l3 -3l0 -2l2 1l1 0l0 -2l2 -1l7 -7l3 0l4 0l4 10l4 0l2 -2l4 -2l3 1l3 7l-3 10l1 2l4 4l14 1l2 -7l2 -1l6 2l4 8l2 1l-1 3l-1 1l-2 3l2 1l4 0l1 -2l-2 -1l1 -5l10 3l2 0l0 1l4 2l4 -4l0 -1l-1 -1l12 -1l0 4l2 2l0 4l2 4l3 -2l4 -11l2 1l17 3l9 6l13 0l4 6l2 1l3 -6l8 -3l11 -1l4 -1l5 3l14 5l3 0l4 -4l1 -3l0 -4l2 -3l2 -2l2 1l13 -4l1 0l0 -4l2 -3l5 -3l17 5l4 2l9 9l7 2l0 1l-3 2l11 11l6 -3l4 0l3 -3l9 0l0 -3l14 -2l3 -2l1 -3l2 -3l5 -2l5 4l3 6l1 1l4 -2l4 -4l3 -2l4 0l5 4l4 1l2 -1l7 -6l5 3l3 4l12 11l4 -2l1 -5l1 -4l2 -2l5 -1l3 1l2 2l1 2l1 4l4 1l3 0l3 -1l1 -1l-1 -3l-4 -2l-5 -4l-1 -2l1 -2l5 -3l1 0l0 2l5 1l5 2l2 -1l1 -1l0 -4l5 -4l3 1l4 4l3 4l15 -4l6 -3l3 0l3 -2l1 -1l82 73l227 109l16 8l7 1l3 5l6 1l3 3l4 1l3 5l10 5l33 -2l4 -3l2 -1l3 0l2 2l5 0l12 -7l7 -2l35 20l16 8l2 4l3 3l8 5l22 18l4 3l6 1l8 0l7 -6l3 -3l3 -1l12 3l5 -2l6 0l5 -2l7 0l-66 65l0 -1l-4 4l-6 7l-49 48l-2 4l2 46l-1 15l1 6l-6 2l-4 -13l-3 -3l1 -6l3 -3l0 -2l-3 -1l0 -3l-2 -5l-4 -2l-2 -2l-3 0l-2 2l-3 -3l-5 -2l-1 1l-20 -3l-6 24l-6 -6l-7 -5l-6 11l-1 -1l-2 4l15 12l-2 6l-7 1l-6 2l0 1l-3 1l-3 -1l-1 -1l0 -2l-12 -2l-13 -4l0 4l-4 1l-1 2l-23 6l-21 2l-6 5l6 11l-20 10l-2 0l-3 0l-5 2l-7 -1l0 1l-2 0l-1 13l1 0l1 7l-10 4l-1 1l1 3l-33 9l-11 5l-23 0l-4 1l-9 -2l-13 1l-4 -1l-7 -5l-9 1l-6 -1l-3 1l-6 2l-10 8l-7 0l-2 -2l-6 0l-4 0l-10 4l-11 -1l-3 3l-9 11l-2 12l0 2l4 6l2 2l5 8l4 2l11 9l0 4l-3 3l9 6l15 7l12 9l11 8l14 5l3 0l19 -5l8 0l7 -1l8 1l5 -5l0 -6l2 -1l2 -5l11 0l3 3l6 -2l3 2l3 3l0 4l-3 0l-2 1l-2 4l0 5l-3 4l0 1l5 4l-1 2l0 1l-1 1l-1 3l1 0l0 3l3 1l-2 11l-4 -2l-4 1l-2 1l1 2l-2 4l-1 -1l-4 5l-4 -2l-4 6l-5 -2l0 -1l-6 -1l2 -5l-12 2l-9 -5l-13 -1l-7 1l-6 -2l-6 0l-1 1l-7 16l-3 16l-4 10l-4 23l9 -2l14 -1l-4 30l4 -1l5 -4l-1 12l-1 -2l2 24l5 -3l1 9l5 -3l1 2l-1 1l2 1l-1 1l-2 7l-1 0l0 1l1 1l1 0l-3 2l-2 5l13 2l-8 4l-1 5l-8 7l-6 9l-16 -7l2 -4l-2 -2l5 -3l-2 -4l-3 0l2 -10l-5 -1l0 3l-6 -1l1 5l-2 9l1 2l-1 3l2 3l5 3l-6 8l-7 7l1 1l-8 2l-17 13l-12 5l-22 18l-6 1l-11 4l-27 -4l-12 2l-13 3l-7 4l-5 4l-11 -1l-44 0l-11 0l-27 3l-15 2l-7 3l-8 2l-6 4l-3 1l-4 -2l-5 -9l-5 -3l-16 -3l-8 -4l-8 -1l-6 -2l-20 -1l-8 -1l-5 0l-1 2l1 5l3 5l1 7l4 8l1 10l7 11l3 7l0 11l3 19l-10 2l23 97l-92 22l-21 -90l0 -8l-1 -3l0 -2l-1 -2l3 -2l14 -4l15 0l2 -2l0 -4l-1 -1l-2 0l-6 -2l-2 1l-4 0l-19 -13l-3 0l4 -8l2 -8l0 -4l-1 -9l-2 -9l-15 -24l-5 -12l-26 -115l-2 -4l-5 -8l-6 -4l-11 -7l-7 -7l-2 -3l-18 -52l-6 -16l-2 -4l-5 -6l-8 -5l-30 -11l-6 -3l-3 -3l-4 -7l-14 -38l-3 -6l-3 -4l-5 -4l-14 -8l-6 -5l-24 -37l-8 -11l-7 -6l-15 -8l-7 -3l-25 -5l-6 -3l-7 -6l-2 -2l-3 -7l-2 -9l3 -18l0 -10l-2 -7l-2 -5l-5 -6l-6 -4l-3 -2l-7 -2l-7 -1l-8 1l-14 6l-7 -1l-4 -1l-5 -4l-2 -2l-2 -5z"/>
-            </svg>
-            <button type="button" class="city-pin" data-city="Sosnowiec" style="left:34.32%;top:26.08%" aria-pressed="false">Sosnowiec</button>
-            <button type="button" class="city-pin" data-city="Jaworzno" style="left:53.71%;top:52.87%" aria-pressed="false">Jaworzno</button>
-            <a class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
-          </div>
-          <p class="region-note" aria-live="polite">Wybierz miasto na mapie.</p>
-        </div>
-
-        <!-- Campy: sekcja przyszłościowa. Aby ją ukryć, dodaj atrybut hidden do poniższego <aside>. -->
-        <aside class="camp" id="campy" aria-labelledby="campy-h" data-reveal hidden>
-          <p class="label"><i></i>Campy piłkarskie · wkrótce</p>
-          <h3 id="campy-h">Jeszcze więcej piłkarskich możliwości.</h3>
-          <p>GBTraining to projekt, który będzie rozwijał się razem ze swoimi zawodnikami. W przyszłości planuję również organizację campów piłkarskich, podczas których uczestnicy będą mieli możliwość intensywnego rozwijania swoich umiejętności, zdobywania nowych doświadczeń i spędzania czasu z osobami dzielącymi tę samą pasję.</p>
-          <p class="small">Więcej informacji już wkrótce.</p>
-          <a class="btn btn--accent" href="https://www.instagram.com/gbtraining.pl/" target="_blank" rel="noopener">Obserwuj mnie na Instagramie <span aria-hidden="true">↗</span></a>
-        </aside>
-      </section>
-
-      <!-- ============ GALERIA + MEDIA SPOŁECZNOŚCIOWE ============ -->
-      <section class="sec gallery" id="galeria" aria-labelledby="galeria-h">
-        <div class="split-head" data-reveal>
-          <div>
-            <p class="label"><i></i>Galeria</p>
-            <h2 class="display" id="galeria-h"><b>Pasja, praca</b> <span>i rozwój na boisku.</span></h2>
-          </div>
-          <p class="lead">Zobacz, jak wygląda piłkarska droga GBTraining, codzienna praca treningowa i rozwijanie umiejętności zawodników.</p>
-        </div>
-
-        <!-- Zdjęcia: przycisk .tile otwiera powiększenie. Puste kafle .shot--empty czekają na materiały z sesji. -->
-        <div class="mosaic" data-reveal>
-          <button class="shot tile t1" type="button" data-full="assets/foto/rozwoj-katowice.webp" data-caption="KS Rozwój Katowice">
-            <img src="assets/foto/rozwoj-katowice.webp" alt="Mateusz Gubała w koszulce KS Rozwój Katowice z numerem 25 i opaską kapitana" width="1400" height="933" loading="lazy">
-            <span class="shot-cap"><span>KS Rozwój Katowice</span><span>(Zawodnik)</span></span>
-          </button>
-          <div class="shot shot--empty t2" role="img" aria-label="Miejsce na zdjęcie: trening indywidualny 1 na 1">
-            <p class="shot-note"><b>Miejsce na zdjęcie</b><span>Trening 1 na 1</span></p>
-          </div>
-          <button class="shot tile t3" type="button" data-full="assets/foto/unia-oswiecim.webp" data-caption="MKP Unia Oświęcim">
-            <img src="assets/foto/unia-oswiecim.webp" alt="Mateusz Gubała w koszulce MKP Unia Oświęcim" width="1000" height="1250" loading="lazy">
-            <span class="shot-cap"><span>MKP Unia Oświęcim</span><span>(IV liga)</span></span>
-          </button>
-          <div class="shot shot--empty t4" role="img" aria-label="Miejsce na zdjęcie: trening w małej grupie">
-            <p class="shot-note"><b>Miejsce na zdjęcie</b><span>Trening w małej grupie</span></p>
-          </div>
-          <button class="shot tile t5" type="button" data-full="assets/foto/mecz.webp" data-caption="Z boiska">
-            <img src="assets/foto/mecz.webp" alt="Walka o piłkę podczas meczu" width="521" height="712" loading="lazy">
-            <span class="shot-cap"><span>Z boiska</span><span>(Mecz)</span></span>
-          </button>
-          <div class="shot shot--empty t6" role="img" aria-label="Miejsce na zdjęcie: ćwiczenia techniczne i motoryczne">
-            <p class="shot-note"><b>Miejsce na zdjęcie</b><span>Ćwiczenia techniczne i motoryczne</span></p>
-          </div>
-        </div>
-
-        <div class="social" data-reveal>
-          <div class="social-head">
-            <h3 class="display display--s"><b>Bądź na bieżąco</b> <span>z GBTraining.</span></h3>
-            <p>Obserwuj moje profile w mediach społecznościowych i zobacz, jak wygląda codzienna praca na boisku. Znajdziesz tam materiały treningowe, piłkarskie inspiracje oraz informacje o rozwoju GBTraining.</p>
-          </div>
-          <div class="social-links">
-            <a href="https://www.instagram.com/gbtraining.pl/" target="_blank" rel="noopener"><span class="net">Instagram</span><span class="handle">@gbtraining.pl</span><span class="go">Obserwuj na Instagramie <span aria-hidden="true">↗</span></span></a>
-            <a href="https://www.tiktok.com/@gbtraining.pl" target="_blank" rel="noopener"><span class="net">TikTok</span><span class="handle">@gbtraining.pl</span><span class="go">Obserwuj na TikToku <span aria-hidden="true">↗</span></span></a>
-            <a href="https://www.facebook.com/profile.php?id=61596464738509" target="_blank" rel="noopener"><span class="net">Facebook</span><span class="handle">GBTraining</span><span class="go">Obserwuj na Facebooku <span aria-hidden="true">↗</span></span></a>
-          </div>
-        </div>
-      </section>
-
       <!-- ============ O MNIE | POZNAJ TRENERA ============ -->
       <section class="sec coach" id="o-mnie" aria-labelledby="o-mnie-h">
         <figure class="shot shot--portrait" data-reveal>
@@ -557,6 +430,134 @@
         </ol>
       </section>
 
+      <!-- ============ CENNIK ============ -->
+      <section class="sec dark pricing" id="cennik" aria-labelledby="cennik-h">
+        <p class="ghost" aria-hidden="true">Cennik</p>
+        <div class="split-head" data-reveal>
+          <div>
+            <p class="label"><i></i>Cennik treningów</p>
+            <h2 class="display" id="cennik-h"><b>Zainwestuj</b> <span>w swój piłkarski rozwój.</span></h2>
+          </div>
+          <p class="lead">Wybierz formę treningu dopasowaną do swoich potrzeb. Niezależnie od liczby uczestników stawiam na indywidualne podejście, jakość ćwiczeń i świadomy rozwój zawodnika.</p>
+        </div>
+        <div class="prices" data-reveal>
+          <article class="price-card price-card--accent">
+            <p class="dots" aria-hidden="true"><i></i></p>
+            <p class="amount"><span class="num">130</span><span class="cur">zł</span></p>
+            <h3>Trening indywidualny 1 na 1</h3>
+            <p class="per">za trening</p>
+          </article>
+          <article class="price-card">
+            <p class="dots" aria-hidden="true"><i></i><i></i></p>
+            <p class="amount"><span class="num">100</span><span class="cur">zł</span></p>
+            <h3>Trening dwuosobowy</h3>
+            <p class="per">za osobę</p>
+          </article>
+          <article class="price-card">
+            <p class="dots" aria-hidden="true"><i></i><i></i><i></i></p>
+            <p class="amount"><span class="num">100</span><span class="cur">zł</span></p>
+            <h3>Trening trzyosobowy</h3>
+            <p class="per">za osobę</p>
+          </article>
+          <div class="price-card price-card--list">
+            <h3>Każdy trening obejmuje</h3>
+            <ul class="ticks">
+              <li>Dobór ćwiczeń do poziomu zawodnika.</li>
+              <li>Pracę nad wybranymi elementami gry.</li>
+              <li>Wskazówki trenerskie.</li>
+              <li>Bieżącą analizę i korektę.</li>
+            </ul>
+            <p class="small">Termin oraz miejsce treningu ustalane są indywidualnie.</p>
+            <a class="btn btn--accent" href="#kontakt">Zarezerwuj termin treningu <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GDZIE TRENUJEMY + CAMPY ============ -->
+      <section class="sec where" id="obszar" aria-labelledby="obszar-h">
+        <div class="where-text" data-reveal>
+          <p class="label"><i></i>Gdzie trenujemy?</p>
+          <h2 class="display" id="obszar-h"><b>Twój rozwój.</b> <span>Bliżej Ciebie.</span></h2>
+          <p class="lead">Prowadzę indywidualne treningi piłkarskie na terenie Jaworzna, Sosnowca i okolicznych miejscowości.</p>
+          <p>Wszystkie treningi odbywają się na wynajętych boiskach, a miejsce i termin ustalamy indywidualnie, w zależności od dostępności obiektów oraz potrzeb zawodnika.</p>
+          <p>Nie wiesz, czy możemy zorganizować trening w Twojej lokalizacji? Skontaktuj się ze mną i ustalimy szczegóły.</p>
+          <a class="btn btn--dark" href="#kontakt">Zapytaj o trening w swojej okolicy <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="model-stage region-model" data-reveal>
+          <!-- Mapa z danych OpenStreetMap: tło (drogi, lasy, woda) jest przyciemnione poza granicami miast.
+               Granice Jaworzna i Sosnowca to dokładne obrysy relacji OSM 2003804 i 2003806, rzut Web Mercator, ten sam kadr co tło. -->
+          <div class="model-frame region-map">
+            <img src="assets/makiety/mapa-jaworzno-sosnowiec.webp" alt="Mapa obszaru treningów z zaznaczonymi granicami Jaworzna i Sosnowca. Sosnowiec leży na północny zachód od Jaworzna." width="1600" height="1307" loading="lazy">
+            <svg class="city-shapes" viewBox="0 0 2400 1960" preserveAspectRatio="none" aria-hidden="true">
+              <path data-city="Sosnowiec" d="M738 902l-1 1l-3 -8l-10 -14l-29 -26l-13 -13l-4 -6l-4 -6l-37 -98l-2 -8l-2 -22l-11 -48l-2 -3l-13 -20l-5 -5l-86 -57l-4 -5l-4 -6l-2 5l-1 -1l0 1l-3 -2l2 -3l-2 -1l-1 3l-14 -9l-5 -5l-48 -44l-2 -3l-2 -6l-4 -20l-5 0l-8 3l-23 2l-6 2l-10 6l-4 2l-54 -1l-3 -2l-4 -6l1 -6l4 -7l1 -5l-10 -31l-5 -49l4 0l1 -7l2 -1l0 -2l9 -2l16 -5l19 -3l37 -1l0 -4l18 -8l35 -8l2 4l2 -1l2 4l1 20l6 1l3 -2l6 -7l8 -3l17 -10l8 2l-1 -24l51 -5l-1 -6l-3 1l-1 -14l1 0l2 -2l21 -2l1 23l13 -2l32 -7l11 -1l-6 13l10 4l8 0l-1 -4l3 -2l1 -4l3 0l-1 12l11 0l9 -1l0 -11l-1 -7l-2 -9l-3 -5l1 0l1 1l4 -2l-1 -3l20 -12l-5 -10l20 -7l-7 -3l27 -5l16 -4l29 -13l14 -5l49 -5l7 0l4 -2l5 7l1 1l13 -1l10 1l8 0l8 -4l15 -11l15 -6l-1 -1l4 -3l2 0l11 0l18 9l0 1l3 1l15 6l16 3l14 2l-1 2l28 10l1 -2l43 15l13 2l-4 11l-6 8l14 8l-2 19l3 10l0 11l19 13l9 -12l2 2l1 -5l9 -1l11 1l3 -9l9 0l12 3l1 -7l9 -2l25 -1l3 1l4 6l2 64l-3 -1l-7 25l2 1l10 -8l1 1l2 0l-1 -2l6 -4l3 -1l0 -1l18 -24l19 -4l14 2l18 0l6 1l16 5l8 3l10 10l3 6l5 3l6 0l2 1l11 0l2 6l0 5l-3 23l2 1l-2 9l-4 -1l-2 6l2 9l-9 26l-5 8l-1 5l28 0l0 3l83 -9l14 3l-7 10l0 4l-3 10l8 -1l15 1l14 0l0 2l13 1l0 2l5 6l0 3l1 0l0 5l-7 0l-4 2l-8 0l-1 0l-1 0l1 22l6 -1l6 2l8 0l4 -3l3 -1l4 2l0 1l0 3l-3 4l-4 4l-13 4l-11 2l2 89l-1 0l-5 3l-1 2l1 2l5 4l4 2l1 3l-1 1l-6 1l-4 -1l-1 -4l-1 -2l-2 -2l-3 -1l-5 1l-2 2l-1 4l-1 5l-4 2l-12 -11l-3 -4l-5 -3l-7 6l-2 1l-4 -1l-5 -4l-4 0l-3 2l-4 4l-4 2l-1 -1l-3 -6l-5 -4l-5 2l-2 3l-1 3l-3 2l-14 2l0 3l-9 0l-3 3l-4 0l-6 3l-11 -11l3 -2l0 -1l-7 -2l-9 -9l-4 -2l-17 -5l-5 3l-2 3l0 4l-1 0l-13 4l-2 -1l-2 2l-2 3l0 4l-1 3l-4 4l-3 0l-14 -5l-5 -3l-4 1l-11 1l-8 3l-3 6l-2 -1l-4 -6l-13 0l-9 -6l-17 -3l-2 -1l-4 11l-3 2l-2 -4l0 -4l-2 -2l0 -4l-12 1l1 1l0 1l-4 4l-4 -2l0 -1l-2 0l-10 -3l-1 5l2 1l-1 2l-2 0l-1 0l-3 -1l2 -3l1 -1l1 -3l-2 -1l-4 -8l-6 -2l-2 1l-2 7l-14 -1l-4 -4l-1 -2l3 -10l-3 -7l-3 -1l-4 2l-2 2l-4 0l-4 -10l-3 0l-3 0l-1 0l-7 7l-2 1l0 2l-1 0l-2 -1l0 2l-3 3l3 6l-11 9l-12 1l-7 9l-2 -1l-2 1l-4 3l-2 0l-4 3l-1 1l-2 1l0 2l8 3l4 0l-6 2l-7 4l-2 5l-6 6l-4 3l-6 -10l-15 7l-6 2l-3 3l-6 3l-11 15l-3 3l-5 5l1 4l1 -2l1 0l4 2l2 -1l4 -2l5 12l16 29l23 13l7 14l-35 15l-23 36l-7 12l1 0l-5 6l-23 20l-142 4l0 3l-4 -3l-4 -2l-1 1l5 2l-1 2l-4 -1l-1 9l-2 5l-4 -3l-1 -6l-4 0l-1 -1l-1 1l-2 -2l-3 1l0 1l-4 2l-1 1z"/>
+              <path data-city="Jaworzno" d="M814 1055l-13 -36l-3 -6l-3 -5l-5 -5l-9 -5l-7 -2l-10 -2l-5 -2l-5 -4l-3 -5l-2 -7l-3 -44l-4 -19l-4 -11l1 -1l4 -2l0 -1l3 -1l2 2l1 -1l1 1l4 0l1 6l4 3l2 -5l1 -9l4 1l1 -2l-5 -2l1 -1l4 2l4 3l0 -3l142 -4l23 -20l5 -6l-1 0l7 -12l23 -36l35 -15l-7 -14l-23 -13l-16 -29l-5 -12l-4 2l-2 1l-4 -2l-1 0l-1 2l-1 -4l5 -5l3 -3l11 -15l6 -3l3 -3l6 -2l15 -7l6 10l4 -3l6 -6l2 -5l7 -4l6 -2l-4 0l-8 -3l0 -2l2 -1l1 -1l4 -3l2 0l4 -3l2 -1l2 1l7 -9l12 -1l11 -9l-3 -6l3 -3l0 -2l2 1l1 0l0 -2l2 -1l7 -7l3 0l4 0l4 10l4 0l2 -2l4 -2l3 1l3 7l-3 10l1 2l4 4l14 1l2 -7l2 -1l6 2l4 8l2 1l-1 3l-1 1l-2 3l2 1l4 0l1 -2l-2 -1l1 -5l10 3l2 0l0 1l4 2l4 -4l0 -1l-1 -1l12 -1l0 4l2 2l0 4l2 4l3 -2l4 -11l2 1l17 3l9 6l13 0l4 6l2 1l3 -6l8 -3l11 -1l4 -1l5 3l14 5l3 0l4 -4l1 -3l0 -4l2 -3l2 -2l2 1l13 -4l1 0l0 -4l2 -3l5 -3l17 5l4 2l9 9l7 2l0 1l-3 2l11 11l6 -3l4 0l3 -3l9 0l0 -3l14 -2l3 -2l1 -3l2 -3l5 -2l5 4l3 6l1 1l4 -2l4 -4l3 -2l4 0l5 4l4 1l2 -1l7 -6l5 3l3 4l12 11l4 -2l1 -5l1 -4l2 -2l5 -1l3 1l2 2l1 2l1 4l4 1l3 0l3 -1l1 -1l-1 -3l-4 -2l-5 -4l-1 -2l1 -2l5 -3l1 0l0 2l5 1l5 2l2 -1l1 -1l0 -4l5 -4l3 1l4 4l3 4l15 -4l6 -3l3 0l3 -2l1 -1l82 73l227 109l16 8l7 1l3 5l6 1l3 3l4 1l3 5l10 5l33 -2l4 -3l2 -1l3 0l2 2l5 0l12 -7l7 -2l35 20l16 8l2 4l3 3l8 5l22 18l4 3l6 1l8 0l7 -6l3 -3l3 -1l12 3l5 -2l6 0l5 -2l7 0l-66 65l0 -1l-4 4l-6 7l-49 48l-2 4l2 46l-1 15l1 6l-6 2l-4 -13l-3 -3l1 -6l3 -3l0 -2l-3 -1l0 -3l-2 -5l-4 -2l-2 -2l-3 0l-2 2l-3 -3l-5 -2l-1 1l-20 -3l-6 24l-6 -6l-7 -5l-6 11l-1 -1l-2 4l15 12l-2 6l-7 1l-6 2l0 1l-3 1l-3 -1l-1 -1l0 -2l-12 -2l-13 -4l0 4l-4 1l-1 2l-23 6l-21 2l-6 5l6 11l-20 10l-2 0l-3 0l-5 2l-7 -1l0 1l-2 0l-1 13l1 0l1 7l-10 4l-1 1l1 3l-33 9l-11 5l-23 0l-4 1l-9 -2l-13 1l-4 -1l-7 -5l-9 1l-6 -1l-3 1l-6 2l-10 8l-7 0l-2 -2l-6 0l-4 0l-10 4l-11 -1l-3 3l-9 11l-2 12l0 2l4 6l2 2l5 8l4 2l11 9l0 4l-3 3l9 6l15 7l12 9l11 8l14 5l3 0l19 -5l8 0l7 -1l8 1l5 -5l0 -6l2 -1l2 -5l11 0l3 3l6 -2l3 2l3 3l0 4l-3 0l-2 1l-2 4l0 5l-3 4l0 1l5 4l-1 2l0 1l-1 1l-1 3l1 0l0 3l3 1l-2 11l-4 -2l-4 1l-2 1l1 2l-2 4l-1 -1l-4 5l-4 -2l-4 6l-5 -2l0 -1l-6 -1l2 -5l-12 2l-9 -5l-13 -1l-7 1l-6 -2l-6 0l-1 1l-7 16l-3 16l-4 10l-4 23l9 -2l14 -1l-4 30l4 -1l5 -4l-1 12l-1 -2l2 24l5 -3l1 9l5 -3l1 2l-1 1l2 1l-1 1l-2 7l-1 0l0 1l1 1l1 0l-3 2l-2 5l13 2l-8 4l-1 5l-8 7l-6 9l-16 -7l2 -4l-2 -2l5 -3l-2 -4l-3 0l2 -10l-5 -1l0 3l-6 -1l1 5l-2 9l1 2l-1 3l2 3l5 3l-6 8l-7 7l1 1l-8 2l-17 13l-12 5l-22 18l-6 1l-11 4l-27 -4l-12 2l-13 3l-7 4l-5 4l-11 -1l-44 0l-11 0l-27 3l-15 2l-7 3l-8 2l-6 4l-3 1l-4 -2l-5 -9l-5 -3l-16 -3l-8 -4l-8 -1l-6 -2l-20 -1l-8 -1l-5 0l-1 2l1 5l3 5l1 7l4 8l1 10l7 11l3 7l0 11l3 19l-10 2l23 97l-92 22l-21 -90l0 -8l-1 -3l0 -2l-1 -2l3 -2l14 -4l15 0l2 -2l0 -4l-1 -1l-2 0l-6 -2l-2 1l-4 0l-19 -13l-3 0l4 -8l2 -8l0 -4l-1 -9l-2 -9l-15 -24l-5 -12l-26 -115l-2 -4l-5 -8l-6 -4l-11 -7l-7 -7l-2 -3l-18 -52l-6 -16l-2 -4l-5 -6l-8 -5l-30 -11l-6 -3l-3 -3l-4 -7l-14 -38l-3 -6l-3 -4l-5 -4l-14 -8l-6 -5l-24 -37l-8 -11l-7 -6l-15 -8l-7 -3l-25 -5l-6 -3l-7 -6l-2 -2l-3 -7l-2 -9l3 -18l0 -10l-2 -7l-2 -5l-5 -6l-6 -4l-3 -2l-7 -2l-7 -1l-8 1l-14 6l-7 -1l-4 -1l-5 -4l-2 -2l-2 -5z"/>
+            </svg>
+            <button type="button" class="city-pin" data-city="Sosnowiec" style="left:34.32%;top:26.08%" aria-pressed="false">Sosnowiec</button>
+            <button type="button" class="city-pin" data-city="Jaworzno" style="left:53.71%;top:52.87%" aria-pressed="false">Jaworzno</button>
+            <a class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+          </div>
+          <p class="region-note" aria-live="polite">Wybierz miasto na mapie.</p>
+        </div>
+
+        <!-- Campy: sekcja przyszłościowa. Aby ją ukryć, dodaj atrybut hidden do poniższego <aside>. -->
+        <aside class="camp" id="campy" aria-labelledby="campy-h" data-reveal hidden>
+          <p class="label"><i></i>Campy piłkarskie · wkrótce</p>
+          <h3 id="campy-h">Jeszcze więcej piłkarskich możliwości.</h3>
+          <p>GBTraining to projekt, który będzie rozwijał się razem ze swoimi zawodnikami. W przyszłości planuję również organizację campów piłkarskich, podczas których uczestnicy będą mieli możliwość intensywnego rozwijania swoich umiejętności, zdobywania nowych doświadczeń i spędzania czasu z osobami dzielącymi tę samą pasję.</p>
+          <p class="small">Więcej informacji już wkrótce.</p>
+          <a class="btn btn--accent" href="https://www.instagram.com/gbtraining.pl/" target="_blank" rel="noopener">Obserwuj mnie na Instagramie <span aria-hidden="true">↗</span></a>
+        </aside>
+      </section>
+
+      <!-- ============ GALERIA + MEDIA SPOŁECZNOŚCIOWE ============ -->
+      <section class="sec gallery" id="galeria" aria-labelledby="galeria-h">
+        <div class="split-head" data-reveal>
+          <div>
+            <p class="label"><i></i>Galeria</p>
+            <h2 class="display" id="galeria-h"><b>Pasja, praca</b> <span>i rozwój na boisku.</span></h2>
+          </div>
+          <p class="lead">Zobacz, jak wygląda piłkarska droga GBTraining, codzienna praca treningowa i rozwijanie umiejętności zawodników.</p>
+        </div>
+
+        <!-- Zdjęcia: przycisk .tile otwiera powiększenie. Puste kafle .shot--empty czekają na materiały z sesji. -->
+        <div class="mosaic" data-reveal>
+          <button class="shot tile t1" type="button" data-full="assets/foto/rozwoj-katowice.webp" data-caption="KS Rozwój Katowice">
+            <img src="assets/foto/rozwoj-katowice.webp" alt="Mateusz Gubała w koszulce KS Rozwój Katowice z numerem 25 i opaską kapitana" width="1400" height="933" loading="lazy">
+            <span class="shot-cap"><span>KS Rozwój Katowice</span><span>(Zawodnik)</span></span>
+          </button>
+          <div class="shot shot--empty t2" role="img" aria-label="Miejsce na zdjęcie: trening indywidualny 1 na 1">
+            <p class="shot-note"><b>Miejsce na zdjęcie</b><span>Trening 1 na 1</span></p>
+          </div>
+          <button class="shot tile t3" type="button" data-full="assets/foto/unia-oswiecim.webp" data-caption="MKP Unia Oświęcim">
+            <img src="assets/foto/unia-oswiecim.webp" alt="Mateusz Gubała w koszulce MKP Unia Oświęcim" width="1000" height="1250" loading="lazy">
+            <span class="shot-cap"><span>MKP Unia Oświęcim</span><span>(IV liga)</span></span>
+          </button>
+          <div class="shot shot--empty t4" role="img" aria-label="Miejsce na zdjęcie: trening w małej grupie">
+            <p class="shot-note"><b>Miejsce na zdjęcie</b><span>Trening w małej grupie</span></p>
+          </div>
+          <button class="shot tile t5" type="button" data-full="assets/foto/mecz.webp" data-caption="Z boiska">
+            <img src="assets/foto/mecz.webp" alt="Walka o piłkę podczas meczu" width="521" height="712" loading="lazy">
+            <span class="shot-cap"><span>Z boiska</span><span>(Mecz)</span></span>
+          </button>
+          <div class="shot shot--empty t6" role="img" aria-label="Miejsce na zdjęcie: ćwiczenia techniczne i motoryczne">
+            <p class="shot-note"><b>Miejsce na zdjęcie</b><span>Ćwiczenia techniczne i motoryczne</span></p>
+          </div>
+        </div>
+
+        <div class="social" data-reveal>
+          <div class="social-head">
+            <h3 class="display display--s"><b>Bądź na bieżąco</b> <span>z GBTraining.</span></h3>
+            <p>Obserwuj moje profile w mediach społecznościowych i zobacz, jak wygląda codzienna praca na boisku. Znajdziesz tam materiały treningowe, piłkarskie inspiracje oraz informacje o rozwoju GBTraining.</p>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/gbtraining.pl/" target="_blank" rel="noopener"><span class="net">Instagram</span><span class="handle">@gbtraining.pl</span><span class="go">Obserwuj na Instagramie <span aria-hidden="true">↗</span></span></a>
+            <a href="https://www.tiktok.com/@gbtraining.pl" target="_blank" rel="noopener"><span class="net">TikTok</span><span class="handle">@gbtraining.pl</span><span class="go">Obserwuj na TikToku <span aria-hidden="true">↗</span></span></a>
+            <a href="https://www.facebook.com/profile.php?id=61596464738509" target="_blank" rel="noopener"><span class="net">Facebook</span><span class="handle">GBTraining</span><span class="go">Obserwuj na Facebooku <span aria-hidden="true">↗</span></span></a>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ FAQ ============ -->
       <section class="sec faq" id="faq" aria-labelledby="faq-h">
         <div class="faq-head" data-reveal>
@@ -651,9 +652,10 @@
             <nav aria-label="Stopka">
               <h3>Na skróty</h3>
               <a href="#treningi">Oferta treningowa</a>
+              <a href="#o-mnie">O mnie</a>
               <a href="#cennik">Cennik</a>
               <a href="#galeria">Galeria</a>
-              <a href="#o-mnie">O mnie</a>
+              <a href="#faq">FAQ</a>
               <a href="#kontakt">Kontakt</a>
             </nav>
             <div>
@@ -677,10 +679,10 @@
     <figure><img alt=""><figcaption></figcaption></figure>
   </dialog>
 
-  <script src="typografia.js?v=20261206"></script>
-  <script src="hero-scroll.js?v=20261206"></script>
-  <script src="liquid-glass.js?v=20261206"></script>
-  <script src="strona.js?v=20261206"></script>
-  <script src="models.js?v=20261206"></script>
+  <script src="typografia.js?v=20261206b"></script>
+  <script src="hero-scroll.js?v=20261206b"></script>
+  <script src="liquid-glass.js?v=20261206b"></script>
+  <script src="strona.js?v=20261206b"></script>
+  <script src="models.js?v=20261206b"></script>
 </body>
 </html>

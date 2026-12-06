@@ -121,6 +121,8 @@
   background: var(--rails), #0b0c0c;
   border-top: 0;
 }
+/* Kariera i Cennik stoją obok siebie: cienka linia oddziela dwie ciemne sekcje. */
+.dark + .dark { border-top: 1px solid var(--line); }
 .split-head {
   display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   gap: clamp(18px, 5vw, 90px); align-items: end;
